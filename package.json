@@ -1,0 +1,43 @@
+{
+  "name": "@agenttrust/sdk",
+  "version": "0.2.0",
+  "description": "Official SDK for AgentTrust — AI agent security, prompt injection detection, and identity verification",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "keywords": [
+    "agenttrust",
+    "prompt-injection",
+    "ai-security",
+    "agent-security",
+    "injection-guard",
+    "trustcode"
+  ],
+  "author": "AgentTrust",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agenttrust/sdk"
+  },
+  "homepage": "https://agenttrust.ai"
+}
